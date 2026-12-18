@@ -1,0 +1,18 @@
+[workspace]
+members = [
+    ".",
+    "pressure_test",
+]
+resolver = "2"
+
+[package]
+name = "jdam9060_relay"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+tokio-modbus = { version = "0.17", default-features = false, features = ["tcp", "rtu"] }
+tokio-serial = "5"
+thiserror = "2"
+anyhow = "1"
